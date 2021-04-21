@@ -1,1 +1,2 @@
-La memoria dinamica ocupa memoria del heap y su principal caracteristica es que puede variar durante la ejecucion de un programa. Es cambio la memoria estatica se almacena en el stack o pila, esta memoria almacenada en el stack no puede cambiar o liberarse manualmente
+La memoria dinamica ocupa memoria del heap y su principal caracteristica es que puede variar durante la ejecucion de un programa. Es cambio la memoria estatica se almacena en el stack o pila, esta memoria almacenada en el stack no puede cambiar o liberarse manualmente.
+La memoria dinamica se utiliza generalmente para crear variables o estructuras dinamicas que nos permiten modificar el tamaño de datos o eliminar elementos de la estructura.
